@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",             // Target modern JavaScript
+    "rootDir": "./src",             // Root directory of TypeScript files
+    "strict": true,                 // Enable strict type-checking
+    "declaration": true,            // Generate .d.ts files for type declarations
+    "declarationDir": "./dist/types", // Output directory for type declarations
+    "esModuleInterop": true,        // Allow default imports from CommonJS modules
+    "moduleResolution": "node",      // Resolve modules in Node.js style
+  },
+  "include": ["src/**/*"],          // Include all files in the src folder
+}

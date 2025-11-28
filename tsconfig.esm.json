@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",             // Use ESNext for ESM output
+    "outDir": "./dist/esm",         // Output directory for ESM
+    "declaration": true,            // Generate .d.ts files for type declarations
+    "declarationDir": "./dist/types", // Output directory for type declarations
+  }
+}

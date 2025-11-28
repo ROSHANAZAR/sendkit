@@ -1,0 +1,51 @@
+{
+ "name": "sendkit",
+ "version": "1.0.0",
+ "description": "Lightweight reusable messaging service (Brevo) — ESM + CJS builds + types",
+ "license": "MIT",
+ "type": "module",
+ "main": "dist/cjs/index.cjs",
+ "module": "dist/esm/index.js",
+ "types": "dist/types/index.d.ts",
+ "exports": {
+  ".": {
+   "import": "./dist/esm/index.js",
+   "require": "./dist/cjs/index.cjs",
+   "types": "./dist/types/index.d.ts"
+  }
+ },
+ "files": [
+  "dist/",
+  "README.md",
+  "LICENSE"
+ ],
+ "scripts": {
+  "clean": "rimraf dist",
+  "build:cjs": "npx esbuild src/index.ts --outfile=dist/cjs/index.cjs --bundle --platform=node --format=cjs",
+  "build:esm": "tsc -p tsconfig.esm.json",
+  "build": "npm run build:cjs && npm run build:esm"
+ },
+ "repository": {
+  "type": "git",
+  "url": "git+https://github.com/ROSHANAZAR/sendkit.git"
+ },
+ "keywords": [
+  "email",
+  "messaging",
+  "brevo",
+  "node"
+ ],
+ "author": "services.dev03@gmail.com",
+ "engines": {
+  "node": ">=18"
+ },
+ "devDependencies": {
+  "@types/node": "^24.10.1",
+  "rimraf": "^5.0.0",
+  "typescript": "^5.4.0",
+  "dotenv": "^17.2.3"
+ },
+ "publishConfig": {
+  "access": "public"
+ }
+}
